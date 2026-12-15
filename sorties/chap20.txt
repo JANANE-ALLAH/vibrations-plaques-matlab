@@ -1,0 +1,45 @@
+--- Fr‚quences de flexion (Hz), modes (1,1) et (1,2)
+a/h= 5  Navier TSDT        1301.73   2871.96
+a/h= 5  EF TSDT 8x8        1301.46   2876.90
+a/h= 5  EF TSDT 16x16      1301.63   2872.93
+a/h= 5  Abaqus S4 20x20    1301.80   2879.40
+a/h= 5  Abaqus S4 40x40    1299.50   2863.40
+a/h=10  Navier TSDT         706.60   1691.57
+a/h=10  EF TSDT 8x8         706.75   1700.26
+a/h=10  EF TSDT 16x16       706.59   1692.77
+a/h=10  Abaqus S4 20x20     708.17   1704.50
+a/h=10  Abaqus S4 40x40     706.76   1692.90
+a/h=20  Navier TSDT         361.80    893.64
+a/h=20  EF TSDT 8x8         362.11    902.89
+a/h=20  EF TSDT 16x16       361.80    894.54
+a/h=20  Abaqus S4 20x20     362.85    902.27
+a/h=20  Abaqus S4 40x40     362.10    895.68
+--- Statique non lin‚aire, w/h au centre
+q=5e+06 : TSDT  8x8  0.19352 (lin‚aire 0.19730)
+q=5e+06 : TSDT 16x16 0.19353 (lin‚aire 0.19730)
+q=5e+06 : Abaqus S4 20x20 0.19253
+q=5e+06 : Abaqus S4 40x40 0.19264
+q=2e+07 : TSDT  8x8  0.64275 (lin‚aire 0.78920)
+q=2e+07 : TSDT 16x16 0.64645 (lin‚aire 0.78921)
+q=2e+07 : Abaqus S4 20x20 0.64066
+q=2e+07 : Abaqus S4 40x40 0.64091
+--- MAN, maillage 8x8, 2989 inconnues
+q=1.0e+05 : 17 pas, 20.1 s, Amax/h=0.1004 … w/w1=1.0006, points limites : 
+q=3.0e+05 : 20 pas, 22.3 s, Amax/h=0.2916 … w/w1=1.0160, points limites : 
+q=6.0e+05 : 22 pas, 25.4 s, Amax/h=0.5342 … w/w1=1.0551, points limites : 1.0579 1.0503
+q=1.2e+06 : 23 pas, 27.1 s, Amax/h=0.8741 … w/w1=1.1404, points limites : 1.1428 1.0848
+n= 6 H=3 : Amax/h=0.5328 … w/w1=1.0575
+n= 8 H=3 : Amax/h=0.5342 … w/w1=1.0551
+n=12 H=3 : Amax/h=0.5342 … w/w1=1.0534
+n= 8 H=1 : Amax/h=0.5439 … w/w1=1.1143
+n= 8 H=5 : Amax/h=0.5339 … w/w1=1.0552
+w/w1=0.90 : A/h MAN 0.1211 | Newmark TSDT 0.1214 | Abaqus 0.1255 ; dur‚es 25 s et 1138 s
+w/w1=1.00 : A/h MAN 0.3618 | Newmark TSDT 0.3629 | Abaqus 0.3886 ; dur‚es 34 s et 1128 s
+w/w1=1.10 : A/h MAN 0.1164 | Newmark TSDT 0.1159 | Abaqus 0.1104 ; dur‚es 24 s et 1130 s
+w/w1=1.20 : A/h MAN 0.0555 | Newmark TSDT 0.0554 | Abaqus 0.0541 ; dur‚es 22 s et 1136 s
+w/w1=0.90 : ‚cart +3.6 %, d‚calage ‚quivalent +0.34 %
+w/w1=1.00 : ‚cart +7.4 %, d‚calage ‚quivalent +0.72 %
+w/w1=1.10 : ‚cart -5.1 %, d‚calage ‚quivalent +0.51 %
+w/w1=1.20 : ‚cart -2.6 %, d‚calage ‚quivalent +0.51 %
+lin‚aire TSDT : Amax/h=0.6061 … w/w1=0.9995
+lin‚aire Abaqus : Amax/h=0.6082 … f/f1=0.9995 (401 points, 110 s)

@@ -1,0 +1,21 @@
+verrouillage, 8x8, f1 adimensionnelle (exact CPT 19.739)
+a/h=  10 complet 21.357 reduit 19.376 mitc 19.382
+a/h= 100 complet 97.470 reduit 20.075 mitc 20.075
+a/h=1000 complet 954.630 reduit 20.083 mitc 20.083
+Navier TSDT 0.04440 FSDT 0.04441 mode(1,2) TSDT 0.10628
+n= 4 MITC4 0.04749 0.13609   TSDT 0.04475 0.11209
+n= 8 MITC4 0.04515 0.11268   TSDT 0.04441 0.10683
+n=16 MITC4 0.04459 0.10788   TSDT 0.04440 0.10636
+n=24 MITC4 0.04449 0.10703   TSDT 0.04440 0.10632
+plaque encastree 16x16 TSDT, a/h=10
+n=0 p=0.0 0.09866
+n=0 p=0.1 0.09989
+n=0 p=0.2 0.10120
+n=1 p=0.0 0.07630
+n=1 p=0.1 0.07657
+n=1 p=0.2 0.07682
+n=5 p=0.0 0.06382
+n=5 p=0.1 0.06274
+n=5 p=0.2 0.06119
+[Warning: Vectorized content might take a long time to create, or it might contain unexpected results. Set 'ContentType' to 'image' for better performance. <a
+href="matlab:warning('off', 'MATLAB:print:ContentTypeImageSuggested')">Click here</a> to not see this message again.] 

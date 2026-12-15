@@ -1,0 +1,10 @@
+c0=5188.7 c_cisaillement=2937.5 m/s
+k h=0.11 : Euler 164.9 Timoshenko 164.6 m/s
+k h=1.01 : Euler 1514.3 Timoshenko 1311.1 m/s
+k h=5.02 : Euler 7511.8 Timoshenko 2672.5 m/s
+20 elements par longueur d'onde : coherente +0.412 % concentree -0.411 %
+10 elements par longueur d'onde : coherente +1.652 % concentree -1.637 %
+ 4 elements par longueur d'onde : coherente +10.266 % concentree -9.968 %
+ 2 elements par longueur d'onde : coherente +10.266 % concentree -36.338 %
+dt c/l=0.999 : sigma plateau 40.473 MPa (rho c v=40.472), pic 48.645 MPa
+dt c/l=0.500 : sigma plateau 40.467 MPa (rho c v=40.472), pic 51.317 MPa

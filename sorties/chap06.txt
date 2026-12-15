@@ -1,0 +1,11 @@
+f = 2.2399 6.2760 9.0690 Hz
+    0.4450   -1.2470    1.8019
+    0.8019   -0.5550   -2.2470
+    1.0000    1.0000    1.0000
+
+participation 52.366 -14.988 5.756 ; masses modales effectives 2742.2 224.6 33.1 kg somme 3000.0
+1 mode(s) : max u3 = 5.4845 mm, deplacement statique modal 2.7422 mm
+2 mode(s) : max u3 = 5.9073 mm, deplacement statique modal 2.9669 mm
+3 mode(s) : max u3 = 5.9120 mm, deplacement statique modal 3.0000 mm
+Newmark max u3 = 5.9114 mm, statique 3.0000 mm
+mu=0.05 f_opt=0.9524 zeta_opt=0.1273 max=6.446 sqrt(1+2/mu)=6.403

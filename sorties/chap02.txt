@@ -1,0 +1,4 @@
+zeta=0.01 delta=0.06283 approx 2pi*zeta=0.06283 rapport amplitudes=1.0649 cycles pour diviser par 2 : 11.03 wd/wn=0.99995
+zeta=0.05 delta=0.31455 approx 2pi*zeta=0.31416 rapport amplitudes=1.3696 cycles pour diviser par 2 : 2.20 wd/wn=0.99875
+zeta=0.20 delta=1.28255 approx 2pi*zeta=1.25664 rapport amplitudes=3.6058 cycles pour diviser par 2 : 0.54 wd/wn=0.97980
+identification delta=0.2773 zeta=0.04408

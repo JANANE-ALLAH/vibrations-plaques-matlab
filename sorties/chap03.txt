@@ -1,0 +1,6 @@
+energie/cycle visqueux 0.06283 (pi c w X^2=0.06283)
+hysteretique 0.06283 (pi k eta X^2=0.06283)  Coulomb 0.04000 (4 F X=0.04000)
+c equivalent Coulomb=4.0263 zeta_eq=0.0637
+perte par demi-cycle 1.0000 mm, demi-cycles avant arret 10, position finale 0.0000 mm
+Zener : eta max=0.3535 a w tau=0.6992 (theorie 0.3536 a 0.7071)
+Rayleigh a=1.14240 b=1.1575e-04 zeta min=0.01150 a 15.85 Hz ; a 1 Hz 0.0913 ; a 80 Hz 0.0302

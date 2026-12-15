@@ -1,0 +1,13 @@
+encastree-libre beta L : 1.87510 4.69409 7.85476 10.99554
+encastree-encastree : 4.73004 7.85320 10.99561
+console acier f = 8.382 52.528 147.081 Hz
+corde : L=0.65 m T=70 N mu=0.4 g/m f1=321.8 Hz
+barre acier encastree-libre : c=5188.7 m/s f1=1297.2 Hz
+L/h=100 n=1  Timoshenko/Euler = 0.9998
+L/h=100 n=3  Timoshenko/Euler = 0.9985
+L/h= 20 n=1  Timoshenko/Euler = 0.9958
+L/h= 20 n=3  Timoshenko/Euler = 0.9644
+L/h= 10 n=1  Timoshenko/Euler = 0.9836
+L/h= 10 n=3  Timoshenko/Euler = 0.8799
+L/h=  5 n=1  Timoshenko/Euler = 0.9397
+L/h=  5 n=3  Timoshenko/Euler = 0.6919

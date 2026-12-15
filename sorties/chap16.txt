@@ -1,0 +1,13 @@
+inconnues 245 ; f1=276.10 Hz T1=3.6219 ms ; fleche lineaire w/h=1.8895
+MAN : w/h=1.11194, 3 factorisations, residu 4.9e-05, 0.15 s
+Newton 10 increments : w/h=1.11195, 34 factorisations, 0.26 s
+echelon : max w/h lineaire 1.8862 non lineaire 1.2625 ; ecart HOIA/Newton 6.39e-08
+Newton : 404 factorisations, 404 corrections, 3.1 s
+HOIA maj=1 : 200 factorisations, 333 series, 4.7 s
+HOIA maj=10 : 20 factorisations, 345 series, 3.2 s ; ecart 6.58e-08
+amplitude w/h=0.05 : w_NL/w_L = 1.0000
+amplitude w/h=0.20 : w_NL/w_L = 1.0070
+amplitude w/h=0.40 : w_NL/w_L = 1.0285
+amplitude w/h=0.60 : w_NL/w_L = 1.0631
+amplitude w/h=0.80 : w_NL/w_L = 1.1088
+amplitude w/h=1.00 : w_NL/w_L = 1.1623

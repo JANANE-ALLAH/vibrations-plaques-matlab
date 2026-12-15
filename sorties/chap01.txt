@@ -1,0 +1,4 @@
+I=3.1250e-10 k=1575.0 N/m mb=0.585 kg meq=0.6379 kg wn=49.690 rad/s f=7.908 Hz T=0.1264 s
+sans masse de la lame : f=8.933 Hz ; avec toute la masse : f=6.064 Hz
+MEF 20 elements : f1=7.9030 Hz f2=78.06 Hz
+vmax=0.4969 m/s amax=24.69 m/s2 energie=0.07875 J

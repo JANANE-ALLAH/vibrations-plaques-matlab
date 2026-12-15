@@ -1,0 +1,10 @@
+barre encastree-libre : erreur relative (%) sur f1, f3
+ne= 4 coherente +0.644 +15.348   concentree -0.641 -15.307   moyenne -0.0050
+ne= 8 coherente +0.161 +4.048   concentree -0.161 -3.968   moyenne -0.0003
+ne=16 coherente +0.040 +1.007   concentree -0.040 -1.001   moyenne -0.0000
+ne=32 coherente +0.010 +0.251   concentree -0.010 -0.251   moyenne -0.0000
+poutre appuyee : erreur (%) f1 f3
+ne= 2 coherente +0.39469 +23.99422 concentree -9.29322 -51.71086
+ne= 4 coherente +0.02597 +1.82725 concentree -2.50073 -18.86932
+ne= 8 coherente +0.00164 +0.12866 concentree -0.63806 -5.44903
+ne=16 coherente +0.00010 +0.00828 concentree -0.16036 -1.42333

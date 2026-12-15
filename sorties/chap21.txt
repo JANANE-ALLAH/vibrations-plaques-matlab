@@ -1,0 +1,5 @@
+[A2] tableau 1 : livre 0.3205 (article 0.3200)
+[A1] n = 0   : livre 9.271 (article 9.276), ‚cart 0.1 %
+[A1] n = 0.5 : livre 7.708 (article 7.800), ‚cart 1.2 %
+[A1] n = 1   : livre 7.090 (article 7.202), ‚cart 1.6 %
+[A1] n = 2   : livre 6.599 (article 6.636), ‚cart 0.6 %

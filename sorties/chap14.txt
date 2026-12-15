@@ -1,0 +1,6 @@
+montee : max 1.1005 a w=1.38 ; juste apres 0.1577
+descente : saut entre w=1.22 (0.3731) et w=1.20 (0.8761)
+lineaire : max 1.5019
+A=0.5 w exact=1.08916 equilibrage 1 harmonique=1.08972
+A=1.0 w exact=1.31778 equilibrage 1 harmonique=1.32288
+A=2.0 w exact=1.97602 equilibrage 1 harmonique=2.00000

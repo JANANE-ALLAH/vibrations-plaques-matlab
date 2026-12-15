@@ -1,0 +1,12 @@
+w dt=1.98 : max |u| sur 400 pas = 1
+w dt=2.02 : max |u| sur 400 pas = 6.21e+48
+dt/T : allongement mesure (theorie)
+dt/T=0.05 allongement 0.817 %
+   mesure 0.817 %
+dt/T=0.10 allongement 3.207 %
+   mesure 3.206 %
+dt/T=0.20 allongement 12.003 %
+   mesure 12.003 %
+w1=24.674 rad/s f1=3.927 Hz v_cr=157.08 m/s
+amplification max 1.7316 a v/vcr=0.625 ; v/vcr=0.5 : 1.7053 ; 1.0 : 1.5481 ; 2.0 : 0.9489
+plaque : T1=6.781 ms w_st=2.9177 mm facteur dynamique 2.0400
