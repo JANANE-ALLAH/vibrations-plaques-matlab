@@ -1,0 +1,10 @@
+porosité uniforme : f1 = 1368.4 Hz, f2 (symétrique) = 6819.2 Hz, 14 pas, 14 s
+  MAN : A1max/h = 0.4118 à w/w1 = 1.0288, Q (demi-puissance) = 24.2, monotone en w : 1
+  Newmark depuis le repos, 11 périodes (7.8 ms) : A/h = 0.2817  (MAN : 0.4122), 15 s
+  Newmark depuis le repos, 25 périodes (17.8 ms) : A/h = 0.3535  (MAN : 0.4122), 34 s
+  Newmark depuis le repos, 60 périodes (42.6 ms) : A/h = 0.4045  (MAN : 0.4122), 85 s
+porosité linéaire : f1 = 1396.8 Hz, f2 (symétrique) = 6945.0 Hz, 14 pas, 13 s
+  MAN : A1max/h = 0.3774 à w/w1 = 1.0240, Q (demi-puissance) = 24.3, monotone en w : 1
+  Newmark depuis le repos, 11 périodes (7.7 ms) : A/h = 0.2635  (MAN : 0.3777), 13 s
+  Newmark depuis le repos, 25 périodes (17.5 ms) : A/h = 0.3346  (MAN : 0.3777), 33 s
+  Newmark depuis le repos, 60 périodes (41.9 ms) : A/h = 0.3725  (MAN : 0.3777), 84 s

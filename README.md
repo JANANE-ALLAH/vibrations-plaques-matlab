@@ -10,7 +10,7 @@ lancer(1:21)   % exécute tous les chapitres
 chap20         % un seul script
 ```
 
-- `chap01.m` à `chap21.m` : un script par chapitre.
+- `chap01.m` à `chap21.m` : un script par chapitre (`chap20b.m`, durée de simulation, est lancé avec le chapitre 20).
 - `lib/` : matériaux FGM poreux, éléments finis de plaque (Mindlin, TSDT), Newmark,
   méthode asymptotique numérique (MAN), équilibrage harmonique.
 - `abaqus/` : écriture et lancement des calculs de comparaison (chapitre 20).
